@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "olitespeedx"
+version = "1.0"
+description = "OpenLiteSpeed / LiteSpeed configuration auditor — a stdlib parser reads the LiteSpeed block format (directives, blocks and heredocs) and builds listeners/vhosts/admin into an install model auto-discovered under a server root or offline image, then rules covering TLS, WebAdmin, the security section, PHP/LSAPI, suEXEC, disclosure, logging, rewrite, LSCache and file permissions, mapped to CWE + MITRE ATT&CK with file:line evidence, a score/grade and TXT/MD/JSON/CSV/SARIF export"
+readme = "README.md"
+requires-python = ">=3.8"
+license = { text = "GPL-3.0" }
+authors = [{ name = "khaled.s.haddad" }]
+keywords = ["openlitespeed", "litespeed", "lsws", "web-server", "tls", "lsapi", "lscache", "cwe", "mitre", "audit", "sarif", "owlsec"]
+classifiers = [
+    "Environment :: Console",
+    "Intended Audience :: Information Technology",
+    "License :: OSI Approved :: GNU General Public License v3 (GPLv3)",
+    "Operating System :: POSIX :: Linux",
+    "Programming Language :: Python :: 3",
+    "Topic :: Security",
+]
+
+[project.urls]
+Homepage = "https://owlsec.org"
+
+[project.scripts]
+OLiteSpeedX = "olitespeedx.entry_point:main"
+
+[tool.setuptools]
+packages = ["olitespeedx"]
