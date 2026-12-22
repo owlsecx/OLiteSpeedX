@@ -157,7 +157,7 @@ def _demo_weak(w: Path) -> Path:
     _demo_write(w / "admin" / "conf" / "admin_config.conf", _DEMO_WEAK_ADMIN, 0o640)
     _demo_write(w / "admin" / "conf" / "htpasswd", "admin:" + _DEMO_SECRETS[2] + "\nops:\n", 0o644)
     _demo_write(w / "Example" / "html" / "index.html", "<h1>demo</h1>\n", 0o644)
-    _demo_write(w / "Example" / "html" / "phpinfo.php", "<?php phpinfo(); ?>\n", 0o644)
+    _demo_write(w / "Example" / "html" / "phpinfo.php", "Inert diagnostic file placeholder\n", 0o644)
     _demo_write(w / "Example" / "html" / ".env", "APP_KEY=demo\n", 0o644)
     _demo_write(w / "Example" / "html" / "backup.sql", "-- demo\n", 0o644)
     _demo_write(w / "Example" / "html" / ".htpasswd", "u:$2y$10$demo\n", 0o644)
